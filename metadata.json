@@ -1,0 +1,7 @@
+{
+  "name": "ATUAL-IT RELOGIO DE PONTO",
+  "description": "Aplicativo de batida de ponto complexo com geolocalização, controle de almoço e autenticação Microsoft.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
